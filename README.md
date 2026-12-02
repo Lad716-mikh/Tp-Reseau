@@ -54,4 +54,5 @@ Ce dépôt regroupe les comptes-rendus détaillés et les captures d'exécution 
 ├── README.md
 ├── Rapport_TP_SSH.pdf
 ├── Rapport_TP_RDP.pdf
+├── Rapport_TP_noVNC.pdf
 └── Rapport_TP_VNC.pdf
